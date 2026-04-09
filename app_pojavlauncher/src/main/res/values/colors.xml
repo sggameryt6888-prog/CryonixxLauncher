@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="control_button_color">#4CC4C4C4</color>
+    <color name="control_button_pressed_color">#4D000000</color>
+
+    <color name="minebutton_color">#38E3A6</color>
+    <color name="background_app">#0A0D14</color>
+    <color name="divider">@color/background_overlay</color>
+    <color name="background_overlay">#1A2234</color>
+    <color name="background_status_bar">#0D1118</color>
+    <color name="background_bottom_bar">#0D1118</color>
+    <color name="icon_outline_color">#FFFFFF</color>
+
+    <color name="primary_text">#F4F8FF</color>
+    <color name="secondary_text">#8C97B3</color>
+    <color name="cryonix_ice">#72D8FF</color>
+    <color name="cryonix_ice_soft">#BDEFFF</color>
+    <color name="cryonix_blue">#4A92FF</color>
+    <color name="cryonix_blue_mid">#296CFF</color>
+    <color name="cryonix_blue_deep">#1B2333</color>
+    <color name="cryonix_blue_night">#10151F</color>
+    <color name="cryonix_green">#38E3A6</color>
+    <color name="cryonix_green_soft">#A5F7D7</color>
+    <color name="cryonix_green_deep">#133A2F</color>
+    <color name="cryonix_surface">#151A24</color>
+    <color name="cryonix_surface_soft">#1A202C</color>
+    <color name="cryonix_surface_alt">#11161F</color>
+    <color name="cryonix_surface_border">#31415E</color>
+    <color name="cryonix_glow">#58CFFF</color>
+    <color name="badlion_blue">@color/cryonix_blue</color>
+    <color name="badlion_blue_dark">@color/cryonix_blue_deep</color>
+    <color name="badlion_blue_deep">@color/cryonix_blue_night</color>
+    <color name="badlion_gold">@color/cryonix_ice</color>
+    <color name="badlion_gold_dark">@color/cryonix_blue_deep</color>
+    <color name="badlion_surface">@color/cryonix_surface</color>
+    <color name="badlion_surface_soft">@color/cryonix_surface_soft</color>
+    <color name="badlion_surface_alt">@color/cryonix_surface_alt</color>
+    <color name="badlion_surface_border">@color/cryonix_surface_border</color>
+</resources>
